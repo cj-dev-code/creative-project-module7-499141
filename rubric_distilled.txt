@@ -1,0 +1,16 @@
+[5] on time rubric submission
+[20] next.js
+[10] mongodb
+[10] register, login, logout
+[10] users can add/edit/delete comments on projects.
+[5] all projects on one page
+[5] page for each project
+[10] project uploading via the editor
+[5] mobile friendly
+[20]
+	[5] Resource Uploader: Comments / Pdfs
+	[5] Quotes selector / viewer
+	[5] pdf selector / viewer
+	[5] (admin only) quote / pdf approver.
+---------
+20+20+10+10+10+10+5+5+5+5=40+40+20=100
