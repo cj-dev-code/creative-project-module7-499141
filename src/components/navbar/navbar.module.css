@@ -1,0 +1,19 @@
+.container{
+    height: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(14, 14, 48);
+}
+
+.logo{
+    font-size: 30pt;
+    font-weight: bold;
+
+}
+
+.imageContainer{
+    position: relative;
+    width:100px;
+    height:50px;
+}

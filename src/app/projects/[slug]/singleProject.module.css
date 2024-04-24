@@ -1,0 +1,82 @@
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.imgContainer{
+    width: 45%;
+    height: 30%;
+}
+
+.imgContainer img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.textContainer{
+    width: 45%;
+    height: 30%;
+}
+
+
+.gistContainer {
+    width: 45% !important;
+    height: 30vh !important;
+    max-height: 30vh !important;
+}
+
+.gistContainer iframe{
+    width: 100% !important;
+    height: 100% !important;
+    max-height: 100% !important;
+}
+
+
+/*.gistContainer::-webkit-scrollbar {
+    display: none;
+}*/
+
+
+
+.titleContainer{
+    width: 90%;
+}
+
+.title{
+    font-size: 52px;
+    text-align: center;
+}
+.description{
+    font-size: 12px;
+    text-align: center;
+}
+
+.commentSectionContainer{
+    width: 45%;
+    height: 30%;
+}
+
+@media screen and (max-width: 1280px) {
+    .post {
+      width: 45%;
+    }
+  }
+  
+@media screen and (max-width: 768px) {
+.imgContainer {
+    width: 100%;
+}
+.textContainer{
+    width: 100%;
+}
+.gistContainer{
+    width: 100% !important;
+    height: 30vh !important;
+    max-height: 30vh !important;
+}
+.commentSectionContainer{
+    width: 100%;
+}
+}
