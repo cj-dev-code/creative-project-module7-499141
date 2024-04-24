@@ -70,3 +70,60 @@ Website:
 	
 	+10 more blocks on formatting, tweaks, etc.
 	+15 hours prior to this block log 
+
+-------------------
+Known bugs:
+	Github GIST:
+		Vertical Scrolling works in dev mode but not in built mode. Showing the dev mode is a mitigating circumstance
+	There are unaddressed size restrictions on the images and pdfs. Room for improvement.
+	Comments:
+		No edit comment mode. Didn't want to implement it for this.
+	Mediore Design:
+		Project Uploader:
+			basic uploader. could replace text inputs with textarea inputs. would probably be better. concerned about exam prep rn though, so not concerned about it rn.
+
+Known works:
+	Home page:
+		Buttons work
+		Navbar works
+	Navigation:
+		Kickbacks work:
+			from login page for auth'd users
+			from register page for registered users.
+			from admin page to home page for non admin users.
+		Brought to you via middleware and auth!
+
+	One Project page:
+		Displays all project cards w/ working redirects to specific projects.
+
+	Each project page:
+		has the gist, image, and commentsection.
+
+	Commenting works
+		Adding/deleting.
+			add 1st, delete last
+	Auth:
+		Register works + provides feedback
+		Login / logout works
+
+	Resources:
+		PDF / Quote upload + approval works.
+			-Can upload if authenticated. Can't if not.
+			- can approve
+			- cannot select unapproved.
+	Mobile view:
+		All pages work (show via zoom)
+-------------------
+demo_pdf_upload: Desktop/demo_pdf.pdf
+	
+
+demo project upload info:
+	title: Demo project!
+	description: This is a demo project for project uploading on the admin account 
+	img: https://media.istockphoto.com/id/1195743934/vector/cute-panda-character-vector-design.jpg?s=2048x2048&w=is&k=20&c=3kie9V0cK6fGPuiVoOPbcoqkDQbdbojPP9S3bZUZDqo=
+	Image description: This is a cute panda image i found on the internet. It's a stock photo. Nothing interesting, but here is the link: https://media.istockphoto.com/id/1195743934/vector/cute-panda-character-vector-design.jpg?s=2048x2048&w=is&k=20&c=3kie9V0cK6fGPuiVoOPbcoqkDQbdbojPP9S3bZUZDqo=
+	demo gist: 19185aab2347f6ad29f5
+	gist analysis: https://gist.github.com/andrewmilson/19185aab2347f6ad29f5 Here is a nice gist I found that covers multipart form uploads in golang.
+	Finaltext: This is a nice demo project for uploading that covers basics about the project. 
+	
+demo slug: 83328 (pingu project)
